@@ -1,0 +1,59 @@
+#-----------------------------------------------------------
+# xsim v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Fri Oct 23 11:24:26 2026
+# Process ID: 10660
+# Current directory: C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/sim_run
+# Command line: xsim.exe -mode tcl -source {xsim.dir/snap_shift/xsim_script.tcl}
+# Log file: C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/sim_run/xsim.log
+# Journal file: C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/sim_run\xsim.jou
+# Running On        :DrKnow
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :13th Gen Intel(R) Core(TM) i5-13500HX
+# CPU Frequency     :2688 MHz
+# CPU Physical cores:14
+# CPU Logical cores :20
+# Host memory       :16858 MB
+# Swap memory       :13958 MB
+# Total Virtual     :30817 MB
+# Available Virtual :17079 MB
+#-----------------------------------------------------------
+source xsim.dir/snap_shift/xsim_script.tcl
+# xsim {snap_shift} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+
+--- T1: å¼‚æ­¥æ¸…é›¶ï¼ˆrst_n=0 ç«‹å³æ¸…é›¶ï¼Œä¸æ—¶é’Ÿæ— å…³ï¼‰ ---
+[65000] PASS  Q=0000                              ÿÿÿæÿÿÿ¸ÿÿÿ¶
+
+--- T2: åŒæ­¥ç½®æ•°ï¼ˆload=1ï¼Œä¸Šå‡æ²¿ç½®å…¥ 1010ï¼‰ ---
+[71000] PASS  Q=1010                      ÿÿÿåÿÿÿ­ÿÿÿ®ÿÿ° 1010
+
+--- T3: å¾ªç¯å·¦ç§»ï¼ˆload=0ï¼Œæ¯æ‹å·¦ç§»ä¸€ä½ï¼‰ ---
+[91000] PASS  Q=0101                      ÿÿÿ¾ÿÿÿ¯ÿÿÿçÿ» 1ÿÿÿ
+[111000] PASS  Q=1010                      ÿÿÿ¾ÿÿÿ¯ÿÿÿçÿ» 2ÿÿÿ
+[131000] PASS  Q=0101                      ÿÿÿ¾ÿÿÿ¯ÿÿÿçÿ» 3ÿÿÿ
+[151000] PASS  Q=1010                      ÿÿÿ¾ÿÿÿ¯ÿÿÿçÿ» 4ÿÿÿ
+
+--- T4: ç§»ä½è¿‡ç¨‹ä¸­åŒæ­¥ç½®æ•°ï¼ˆload=1 ç½®å…¥ 1100ï¼‰ ---
+[171000] PASS  Q=1100              ÿÿÿ§ÿÿÿÿÿÿåÿÿÿ­ÿÿÿ®ÿÿ° 1100
+[191000] PASS  Q=1001                  ÿÿÿçÿÿÿ•ÿÿÿÿÿÿçÿ» 1ÿÿÿ
+[211000] PASS  Q=0011                  ÿÿÿçÿÿÿ•ÿÿÿÿÿÿçÿ» 2ÿÿÿ
+
+--- T5: ç§»ä½è¿‡ç¨‹ä¸­å¼‚æ­¥æ¸…é›¶ ---
+[220000] PASS  Q=0000                  ÿÿÿçÿÿÿ½ÿÿÿ­ÿÿÿæÿÿÿ¸ÿÿÿ¶
+
+--- T6: æ¸…é›¶åé‡æ–°åŒæ­¥ç½®æ•° ---
+[231000] PASS  Q=1001              ÿÿÿ¸ÿÿÿ¶ÿÿÿéÿÿÿ–ÿÿÿ®ÿÿ° 1001
+[251000] PASS  Q=0011          ÿÿÿéÿÿÿ–ÿÿÿ¦ÿÿÿïÿˆ10ÿÿÿ†’001ÿÿÿ‰
+
+============================
+===  ALL TESTS PASSED  ===
+============================
+
+$finish called at time : 251 ns : File "C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sim_1/new/tb_shift_reg4.v" Line 83
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Oct 23 11:24:28 2026...

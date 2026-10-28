@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+
+--- Test 1: SW_in = 0 ---
+[211000] PASS  sel=0  display_out=01111001111
+[431000] PASS  sel=1  display_out=10110010010
+[851000] PASS  sel=2  display_out=11010000110

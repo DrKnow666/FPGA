@@ -1,0 +1,50 @@
+#-----------------------------------------------------------
+# xsim v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Fri Oct 23 10:47:09 2026
+# Process ID: 3288
+# Current directory: C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg/sim_run
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_snapshot/xsim_script.tcl}
+# Log file: C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg/sim_run/xsim.log
+# Journal file: C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg/sim_run\xsim.jou
+# Running On        :DrKnow
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :13th Gen Intel(R) Core(TM) i5-13500HX
+# CPU Frequency     :2688 MHz
+# CPU Physical cores:14
+# CPU Logical cores :20
+# Host memory       :16858 MB
+# Swap memory       :13958 MB
+# Total Virtual     :30817 MB
+# Available Virtual :17404 MB
+#-----------------------------------------------------------
+source xsim.dir/sim_snapshot/xsim_script.tcl
+# xsim {sim_snapshot} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+
+--- Test 1: SW_in = 0 ---
+[211000] PASS  sel=0  display_out=01111001111
+[431000] PASS  sel=1  display_out=10110010010
+[851000] PASS  sel=2  display_out=11010000110
+[1271000] PASS  sel=3  display_out=11101001100
+
+--- Test 2: SW_in = 1 ---
+[2111000] PASS  sel=0  display_out=11101001111
+[2531000] PASS  sel=1  display_out=11010010010
+[2951000] PASS  sel=2  display_out=10110000110
+[3371000] PASS  sel=3  display_out=01111001100
+
+--- Test 3: Switch back SW_in = 0 ---
+[4211000] PASS  sel=0  display_out=01111001111
+
+============================
+===  ALL TESTS PASSED  ===
+============================
+
+$finish called at time : 4211 ns : File "C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg/display_7seg.srcs/sim_1/new/display_7seg_tb.v" Line 69
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Oct 23 10:47:11 2026...

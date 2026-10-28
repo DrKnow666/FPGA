@@ -1,0 +1,50 @@
+
+****** xsim v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Fri Oct 23 11:24:19 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/snap_dff/xsim_script.tcl
+# xsim {snap_dff} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+
+--- T1: 异步复位（时钟任意相位，R_n=0 立即清零） ---
+[87000] PASS  Q=0  （门级与行为级一致）                            ������������
+
+--- T2: 异步置位（S_n=0 立即置 1） ---
+[110000] PASS  Q=1  （门级与行为级一致）                            ������������
+
+--- T3/T4: 时钟上升沿采样 D=0 / D=1 ---
+[111000] PASS  Q=0  （门级与行为级一致）                    ���������������� D=0
+[131000] PASS  Q=1  （门级与行为级一致）                    ���������������� D=1
+
+--- T5: CLK=1 期间 D 变化不影响输出（边沿触发特性） ---
+[134000] PASS  Q=1  （门级与行为级一致）          CLK=1 ������ D����������������
+
+--- T6: CLK=0 期间 D 变化不影响输出 ---
+[145000] PASS  Q=1  （门级与行为级一致）          CLK=0 ������ D����������������
+
+--- T7: 再次上升沿采样 D=0 ---
+[151000] PASS  Q=0  （门级与行为级一致）                    ���������������� D=0
+
+--- T8: CLK=1 期间异步复位立即生效 ---
+[162000] PASS  Q=0  （门级与行为级一致）                CLK=��������������������
+
+--- T9: CLK=0 期间异步置位立即生效 ---
+[188000] PASS  Q=1  （门级与行为级一致）                CLK=��������������������
+
+--- T10: 复位释放后恢复正常采样 ---
+[211000] PASS  Q=1  （门级与行为级一致）        ���������������������������� D=1
+[231000] PASS  Q=0  （门级与行为级一致）                        ������������ D=0
+
+============================
+===  ALL TESTS PASSED  ===
+============================
+
+$finish called at time : 231 ns : File "C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sim_1/new/tb_dff.v" Line 84
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Oct 23 11:24:25 2026...

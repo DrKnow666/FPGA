@@ -1,0 +1,1 @@
+-debug "typical" "tb_display_7seg" -s "sim_snapshot" 

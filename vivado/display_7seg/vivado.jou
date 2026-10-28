@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sun Oct 25 16:53:07 2026
+# Process ID: 15312
+# Current directory: C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent4300 C:\Users\DrKnow\Desktop\NEW\vivado\display_7seg\display_7seg.xpr
+# Log file: C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg/vivado.log
+# Journal file: C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg\vivado.jou
+# Running On        :DrKnow
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :13th Gen Intel(R) Core(TM) i5-13500HX
+# CPU Frequency     :2688 MHz
+# CPU Physical cores:14
+# CPU Logical cores :20
+# Host memory       :16858 MB
+# Swap memory       :13958 MB
+# Total Virtual     :30817 MB
+# Available Virtual :19772 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/DrKnow/Desktop/NEW/vivado/display_7seg/display_7seg.xpr
+update_compile_order -fileset sources_1
