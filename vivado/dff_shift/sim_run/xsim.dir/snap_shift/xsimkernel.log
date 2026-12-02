@@ -1,7 +1,0 @@
-Running: xsim.dir/snap_shift/xsimk.exe -runall -simmode gui -wdb snap_shift.wdb -simrunnum 0 -socket 61983
-Design successfully loaded
-Design Loading Memory Usage: 10488 KB (Peak: 10488 KB)
-Design Loading CPU Usage: 15 ms
-Simulation completed
-Simulation Memory Usage: 11388 KB (Peak: 11388 KB)
-Simulation CPU Usage: 15 ms

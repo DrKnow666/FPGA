@@ -1,0 +1,11 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sim_1/new/tb_dff_behavior.v,1793933075,verilog,,,,tb_dff_behavior,,,,,,,,
+C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sim_1/new/tb_dff_gate.v,1793935783,verilog,,,,tb_dff_gate,,,,,,,,
+C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sim_1/new/tb_shift_reg4.v,1793933088,verilog,,,,tb_shift_reg4,,,,,,,,
+C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sources_1/new/dff_behavior.v,1793932682,verilog,,C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sim_1/new/tb_dff_behavior.v,,dff_behavior,,,,,,,,
+C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sources_1/new/dff_gate.v,1793935801,verilog,,C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sim_1/new/tb_dff_gate.v,,dff_gate,,,,,,,,
+C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sources_1/new/shift_reg4.v,1793932690,verilog,,C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.srcs/sim_1/new/tb_shift_reg4.v,,shift_reg4,,,,,,,,

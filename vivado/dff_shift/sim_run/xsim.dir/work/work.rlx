@@ -1,9 +1,0 @@
-0.7
-2020.2
-May 22 2024
-19:03:11
-C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sim_1/new/tb_dff.v,1792725207,verilog,,,,tb_dff,,,,,,,,
-C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sim_1/new/tb_shift_reg4.v,1792725260,verilog,,,,tb_shift_reg4,,,,,,,,
-C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sources_1/new/dff_behav.v,1792725170,verilog,,C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sim_1/new/tb_dff.v,,dff_behav,,,,,,,,
-C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sources_1/new/dff_gate.v,1792725164,verilog,,C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sources_1/new/shift_reg4.v,,dff_gate,,,,,,,,
-C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sources_1/new/shift_reg4.v,1792725254,verilog,,C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sim_1/new/tb_shift_reg4.v,,shift_reg4,,,,,,,,

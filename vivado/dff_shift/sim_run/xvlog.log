@@ -1,6 +1,0 @@
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sources_1/new/dff_gate.v" into library work
-INFO: [VRFC 10-311] analyzing module dff_gate
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sources_1/new/shift_reg4.v" into library work
-INFO: [VRFC 10-311] analyzing module shift_reg4
-INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/DrKnow/Desktop/NEW/vivado/dff_shift/dff_shift.srcs/sim_1/new/tb_shift_reg4.v" into library work
-INFO: [VRFC 10-311] analyzing module tb_shift_reg4

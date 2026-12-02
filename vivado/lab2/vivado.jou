@@ -1,0 +1,47 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Nov 11 16:29:29 2026
+# Process ID: 21976
+# Current directory: C:/Users/DrKnow/Desktop/NEW/vivado/lab2
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7864 C:\Users\DrKnow\Desktop\NEW\vivado\lab2\lab2.xpr
+# Log file: C:/Users/DrKnow/Desktop/NEW/vivado/lab2/vivado.log
+# Journal file: C:/Users/DrKnow/Desktop/NEW/vivado/lab2\vivado.jou
+# Running On        :DrKnow
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :13th Gen Intel(R) Core(TM) i5-13500HX
+# CPU Frequency     :2688 MHz
+# CPU Physical cores:14
+# CPU Logical cores :20
+# Host memory       :16858 MB
+# Swap memory       :11811 MB
+# Total Virtual     :28669 MB
+# Available Virtual :9241 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/DrKnow/Desktop/NEW/vivado/lab2/lab2.xpr
+launch_simulation
+source tb_dff_behavior.tcl
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_shift_reg4 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top shift_reg4 [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+launch_simulation
+close_sim
+launch_simulation
+source tb_shift_reg4.tcl
+close_sim

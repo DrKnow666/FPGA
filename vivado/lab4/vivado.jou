@@ -1,0 +1,63 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Dec  2 16:34:17 2026
+# Process ID: 20340
+# Current directory: C:/Users/DrKnow/Desktop/NEW/vivado/lab4
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent22988 C:\Users\DrKnow\Desktop\NEW\vivado\lab4\lab4.xpr
+# Log file: C:/Users/DrKnow/Desktop/NEW/vivado/lab4/vivado.log
+# Journal file: C:/Users/DrKnow/Desktop/NEW/vivado/lab4\vivado.jou
+# Running On        :DrKnow
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :13th Gen Intel(R) Core(TM) i5-13500HX
+# CPU Frequency     :2688 MHz
+# CPU Physical cores:14
+# CPU Logical cores :20
+# Host memory       :16858 MB
+# Swap memory       :8053 MB
+# Total Virtual     :24911 MB
+# Available Virtual :9642 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/DrKnow/Desktop/NEW/vivado/lab4/lab4.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_shift.tcl
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top fsm [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_fsm [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_fsm.tcl
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top clock [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_clock [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+launch_simulation
+close_sim
+launch_simulation
+source tb_clock.tcl
+close_sim

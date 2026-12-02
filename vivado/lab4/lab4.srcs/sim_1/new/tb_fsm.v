@@ -1,0 +1,39 @@
+`timescale 1ns / 1ns
+module tb_fsm;
+
+reg  BTNS = 1'b1;
+reg  BTNU;
+reg  SW1;
+wire LED5;
+wire LED6;
+wire LED7;
+wire LED0;
+
+fsm uut(
+.BTNU(BTNU), .BTNS(BTNS), .SW1(SW1),
+.LED0(LED0), .LED5(LED5), .LED6(LED6), .LED7(LED7)
+);
+
+always #2 BTNS = ~BTNS;
+
+initial begin : stim
+    reg [24:0] v;
+    integer k;
+
+    BTNU = 1'b0;
+    SW1  = 1'b0;
+
+    @(negedge BTNS); BTNU = 1'b1;
+    @(posedge BTNS); #1; BTNU = 1'b0;
+
+    v = 25'b0010101101011100010101100;
+    for (k = 24; k >= 0; k = k - 1) begin
+        @(negedge BTNS); SW1 = v[k];
+        @(posedge BTNS);
+    end
+
+    @(negedge BTNS);
+
+    $stop;
+end
+endmodule

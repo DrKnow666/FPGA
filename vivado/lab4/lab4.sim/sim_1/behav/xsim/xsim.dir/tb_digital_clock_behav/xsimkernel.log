@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_digital_clock_behav/xsimk.exe -simmode gui -wdb tb_digital_clock_behav.wdb -simrunnum 0 -socket 64230
+Design successfully loaded
+Design Loading Memory Usage: 10152 KB (Peak: 10152 KB)
+Design Loading CPU Usage: 31 ms
+Simulation completed
+Simulation Memory Usage: 10844 KB (Peak: 10844 KB)
+Simulation CPU Usage: 139 ms
